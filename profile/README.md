@@ -26,7 +26,8 @@ sharing     a plan is a link, a file, a CSV or a Markdown summary
 
 [![Budgeteer: cost per month by resource type, the plan total against both budgets and the summary in plain words](https://raw.githubusercontent.com/MinimumViableTools/Budgeteer/main/assets/overview.png)](https://minimumviabletools.github.io/Budgeteer/)
 
-```
-open it    https://minimumviabletools.github.io/Budgeteer/
-source     https://github.com/MinimumViableTools/Budgeteer
-```
+
+[**open it**](https://minimumviabletools.github.io/Budgeteer/)
+
+[**source**](https://github.com/MinimumViableTools/Budgeteer)
+
